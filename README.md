@@ -52,10 +52,10 @@ An image enhancement project exploring AI-powered image processing.
 
 ## 🎯 Career Interests
 
-- Data Analytics
-- MIS & Reporting
-- Business Operations
-- Graduate Trainee Opportunities
+- Data Analyst
+- Business Intelligence & Reporting Analyst
+- MIS Analyst
+- Entry-level Data Analytics opportunities
 
 ---
 
