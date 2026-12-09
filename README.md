@@ -1,66 +1,57 @@
-
-
 # Hi, I'm Anshuman Ray 👋
 
-### Computer Science Graduate | Python & Data Analytics Enthusiast
+### Aspiring Data Analyst | Python · SQL · Excel · Power BI
 
-I enjoy exploring data, building practical projects and experimenting with technology. I'm interested in using programming and analytical tools to solve problems and turn ideas into useful applications.
+Computer Science graduate with **six months of Data Analyst internship experience**. I use data tools to clean and explore datasets, identify useful patterns, and communicate findings through clear reports and dashboards.
 
----
+My project work spans exploratory analysis, SQL querying, spreadsheet analysis, and interactive Power BI reporting. I’m continuing to build practical skills and am especially interested in turning raw data into insights that help people make better decisions.
 
-## 🛠️ Technical Skills
+## 🧰 Skills
 
-- **Programming:** Python
-- **Database & Querying:** SQL
-- **Data Analysis:** Pandas, NumPy, Data Cleaning, EDA
-- **Data Visualization:** Matplotlib, Power BI
-- **Spreadsheet:** Microsoft Excel
-- **Tools:** Jupyter Notebook, Git, GitHub
+- **Programming & analysis:** Python, Pandas, NumPy, data cleaning, exploratory data analysis
+- **Databases:** SQL, SQLite
+- **Reporting & visualization:** Power BI, Microsoft Excel, Matplotlib, dashboards, KPI reporting
+- **Workflow:** Jupyter Notebook, Git, GitHub
 
 ## 🚀 Featured Projects
 
-### 🚦 Bengaluru Road Safety Intelligence | Power BI, SQL, Excel, Python
-Analyzed Bengaluru road-safety data from 2018–2022 and built a two-page interactive Power BI report.
+### 🚦 Bengaluru Road Safety Intelligence
+**Python · SQL · Excel · Power BI**
 
-- Explored accident and fatality trends across 44 traffic-police stations and three zones.
-- Reported 19,565 accident cases and 3,523 people killed; compared yearly and zone-level outcomes.
-- Added year and zone slicers, trend charts, comparisons, and fatality KPI cards.
+Analyzed Bengaluru road-safety data from 2018–2022 and built a two-page interactive Power BI report with year and zone filters.
 
-🔗 [View Repository](https://github.com/anshumanray111-oss/bengaluru-road-safety-intelligence)
+- Explored **44 traffic-police station records** across three zones.
+- Summarized **19,565 accident cases** and **3,523 people killed**.
+- Compared annual accident and fatality trends, zone-level outcomes, and a people-killed-per-fatal-case KPI.
+- The repository includes the report, analysis files, source attribution, and dashboard screenshots.
+
+[View the project on GitHub](https://github.com/anshumanray111-oss/bengaluru-road-safety-intelligence)
 
 ### 📊 Restaurant Data Analysis | Cognifyz
-Exploratory data analysis of restaurant data using Python, Pandas, NumPy and Matplotlib.
+**Python · Pandas · NumPy · Matplotlib**
 
-- Analysed 9,551 records across 21 columns.
-- Explored cuisines, pricing, ratings and online delivery trends.
+Explored restaurant data to understand cuisines, pricing, ratings, and online delivery patterns.
+
+- Analyzed **9,551 records across 21 columns**.
 - Completed Level 1 and Level 2 project tasks.
 
-🔗 [View Repository](https://github.com/anshumanray111-oss/Cognifyz-Data-Analysis)
+[View the project on GitHub](https://github.com/anshumanray111-oss/Cognifyz-Data-Analysis)
 
 ### 🖼️ AI Image Enhancer
-An image enhancement project exploring AI-powered image processing.
+An image-enhancement project exploring AI-powered image processing.
 
-🔗 [View Repository](https://github.com/anshumanray111-oss/AI-IMAGE-ENHANCER-PROJECT)
+[View the project on GitHub](https://github.com/anshumanray111-oss/AI-IMAGE-ENHANCER-PROJECT)
 
----
+## 🌱 Growing my skills
 
-## 🌱 Currently Learning
+Currently strengthening my Python, SQL, data analysis, and visualization skills through hands-on projects.
 
-- Improving Python and SQL skills
-- Data analysis and visualization
-- Building practical projects
+## 🎯 Career focus
 
-## 🎯 Career Interests
+Interested in early-career opportunities in **Data Analytics, Business Intelligence and Reporting, and MIS Analysis**.
 
-- Data Analyst
-- Business Intelligence & Reporting Analyst
-- MIS Analyst
-- Entry-level Data Analytics opportunities
+## 🤝 Connect
 
----
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Anshuman Ray](https://www.linkedin.com/in/anshuman-ray-24a3b2254)
-- **GitHub:** [anshumanray111-oss](https://github.com/anshumanray111-oss)
-- **Email:** [jibanray404@gmail.com](mailto:jibanray404@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/anshuman-ray-24a3b2254)
+- [GitHub](https://github.com/anshumanray111-oss)
+- [Email](mailto:jibanray404@gmail.com)
