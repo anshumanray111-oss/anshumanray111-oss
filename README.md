@@ -16,9 +16,17 @@ I enjoy exploring data, building practical projects and experimenting with techn
 - **Data Visualization:** Matplotlib, Power BI
 - **Spreadsheet:** Microsoft Excel
 - **Tools:** Jupyter Notebook, Git, GitHub
-- 
 
 ## 🚀 Featured Projects
+
+### 🚦 Bengaluru Road Safety Intelligence | Power BI, SQL, Excel, Python
+Analyzed Bengaluru road-safety data from 2018–2022 and built a two-page interactive Power BI report.
+
+- Explored accident and fatality trends across 44 traffic-police stations and three zones.
+- Reported 19,565 accident cases and 3,523 people killed; compared yearly and zone-level outcomes.
+- Added year and zone slicers, trend charts, comparisons, and fatality KPI cards.
+
+🔗 [View Repository](https://github.com/anshumanray111-oss/bengaluru-road-safety-intelligence)
 
 ### 📊 Restaurant Data Analysis | Cognifyz
 Exploratory data analysis of restaurant data using Python, Pandas, NumPy and Matplotlib.
@@ -27,12 +35,12 @@ Exploratory data analysis of restaurant data using Python, Pandas, NumPy and Mat
 - Explored cuisines, pricing, ratings and online delivery trends.
 - Completed Level 1 and Level 2 project tasks.
 
-🔗[View Repository](https://github.com/anshumanray111-oss/Cognifyz-Data-Analysis)
+🔗 [View Repository](https://github.com/anshumanray111-oss/Cognifyz-Data-Analysis)
 
 ### 🖼️ AI Image Enhancer
 An image enhancement project exploring AI-powered image processing.
 
-🔗[View Repository](https://github.com/anshumanray111-oss/AI-IMAGE-ENHANCER-PROJECT)
+🔗 [View Repository](https://github.com/anshumanray111-oss/AI-IMAGE-ENHANCER-PROJECT)
 
 ---
 
@@ -50,7 +58,6 @@ An image enhancement project exploring AI-powered image processing.
 - Graduate Trainee Opportunities
 
 ---
-
 
 ## 🤝 Connect With Me
 
