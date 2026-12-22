@@ -1,0 +1,7 @@
+{
+  "name": "anshuman-profile-cards",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"render": "node profile/render.mjs", "fetch": "node profile/fetch.mjs", "test": "node profile/test.mjs"}
+}

@@ -1,0 +1,236 @@
+{
+  "username": "anshumanray111-oss",
+  "name": "Anshuman Ray",
+  "pixelName": "ANSHUMAN",
+  "role": "Aspiring Data Analyst",
+  "subtitle": "Python • SQL • Excel • Power BI",
+  "tagline": "Turning raw data into clear, actionable insights.",
+  "bio": "Computer Science graduate with six months of Data Analyst internship experience. Building practical analytics, BI and reporting projects while developing cloud and DevOps skills.",
+  "focus": "Data Analytics / Business Intelligence / MIS Reporting",
+  "avatarPixels": [
+    "0122222334333322222332222111111122112110",
+    "0222223333332222222222222221111112211110",
+    "0222223333333322222222232222111111121110",
+    "1322233333332223322222222222321111112111",
+    "2332233333334332322222222232222111111210",
+    "2333333333333333322222222222222211111121",
+    "2323433333333433332222222222222231111111",
+    "2333233334333333432332222222222223211111",
+    "2334322333333333343233222222222222211111",
+    "3433333233332244334323332222222233332211",
+    "2433333332333366433432343222344455655554",
+    "2333433333333346665343344334565555555555",
+    "2334444333332223466543344555555555544455",
+    "2333343443332222234665445555455555544456",
+    "3333334343332222222356445545455555555554",
+    "5533333444432222222223456556655555565222",
+    "3653333344432223222222542234655545554121",
+    "0365433333322222223224511312544444445443",
+    "0036543333322222222224543335433333345566",
+    "0002564333222222222235566665432222224655",
+    "1000145442222222222235555555311222025555",
+    "0100003432222222222245455566521222255555",
+    "0110000243222222222244445555553222455555",
+    "0011100023432223222245455555555324555544",
+    "0101110001443222222235455555554334444444",
+    "0100111000025422223235455544443333333333",
+    "0110011100002343223224455544443323333333",
+    "0111001110000024333223455443333111232223",
+    "0111100011001001353222344433321111122223",
+    "0011110001100111112432234333222222222223",
+    "0011110000111000000124424333233333322231",
+    "0011011110011100000001234333333333323310",
+    "0001011110000111000110011333333333333100",
+    "0000110111000001110000000133333322331000",
+    "0000011111100000111100000133332233210000",
+    "0000001111110000000111110233333331000000",
+    "0000000011110100000000110232222210000000",
+    "0000000000111110110000000342110000000000",
+    "0000000000000000110100000221000000000000",
+    "0000000000000000000000000000000000000000"
+  ],
+  "about": [
+    {
+      "date": "NOW",
+      "message": "Building an explainable customer churn analysis",
+      "detail": "Learning project • model results pending"
+    },
+    {
+      "date": "LEARNING",
+      "message": "Strengthening Python, SQL and Power BI",
+      "detail": "Analytics, AWS fundamentals, Linux and CI/CD"
+    },
+    {
+      "date": "SHIPPED",
+      "message": "Published a 16-week AWS & DevOps learning hub",
+      "detail": "112 daily lessons • live on GitHub Pages"
+    },
+    {
+      "date": "BACKGROUND",
+      "message": "Computer Science graduate + data analyst intern",
+      "detail": "Six months of practical internship experience"
+    }
+  ],
+  "stack": [
+    [
+      "Python",
+      "PY",
+      "#3776AB"
+    ],
+    [
+      "SQL",
+      "SQL",
+      "#D97706"
+    ],
+    [
+      "Excel",
+      "XLS",
+      "#217346"
+    ],
+    [
+      "Power BI",
+      "BI",
+      "#E6B727"
+    ],
+    [
+      "Pandas",
+      "PD",
+      "#7668C5"
+    ],
+    [
+      "NumPy",
+      "NP",
+      "#4DABCF"
+    ],
+    [
+      "Jupyter",
+      "JY",
+      "#E87931"
+    ],
+    [
+      "Git",
+      "GT",
+      "#F05032"
+    ],
+    [
+      "GitHub",
+      "GH",
+      "#8092A0"
+    ],
+    [
+      "AWS",
+      "AWS",
+      "#FF9900"
+    ],
+    [
+      "Linux",
+      "LX",
+      "#D7A32E"
+    ],
+    [
+      "Bash",
+      "SH",
+      "#5CA658"
+    ],
+    [
+      "Docker",
+      "DK",
+      "#2496ED"
+    ],
+    [
+      "Terraform",
+      "TF",
+      "#9374DF"
+    ],
+    [
+      "Matplotlib",
+      "MPL",
+      "#5183A2"
+    ],
+    [
+      "Actions",
+      "CI",
+      "#458AE9"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "Road Safety Intelligence",
+      "repo": "bengaluru-road-safety-intelligence",
+      "description": [
+        "Analyzed Bengaluru road safety trends",
+        "and built an interactive Power BI report."
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "Power BI"
+      ],
+      "language": "Data analytics"
+    },
+    {
+      "name": "AWS & DevOps Learning Hub",
+      "repo": "aws-cloud-devops-learning-platform",
+      "description": [
+        "A practical 112-day cloud and DevOps",
+        "learning platform with labs and quizzes."
+      ],
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "CI/CD"
+      ],
+      "language": "Web platform"
+    },
+    {
+      "name": "Restaurant Market Analysis",
+      "repo": "restaurant-market-analysis",
+      "description": [
+        "Explored 9,551 restaurant listings across",
+        "cuisines, pricing and ratings."
+      ],
+      "tags": [
+        "Python",
+        "Pandas",
+        "EDA"
+      ],
+      "language": "Jupyter"
+    },
+    {
+      "name": "AI Image Enhancer",
+      "repo": "AI-IMAGE-ENHANCER-PROJECT",
+      "description": [
+        "Responsive image upscaling with",
+        "AI integration and an offline fallback."
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "AI"
+      ],
+      "language": "Web app"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "mark": "GH",
+      "url": "https://github.com/anshumanray111-oss"
+    },
+    {
+      "label": "LinkedIn",
+      "mark": "in",
+      "url": "https://www.linkedin.com/in/anshuman-ray-24a3b2254"
+    },
+    {
+      "label": "Email",
+      "mark": "@",
+      "url": "mailto:jibanray404@gmail.com"
+    },
+    {
+      "label": "Live AWS site",
+      "mark": ">",
+      "url": "https://anshumanray111-oss.github.io/aws-cloud-devops-learning-platform/"
+    }
+  ]
+}
